@@ -1,6 +1,6 @@
 # Faisal Hills AI Lead Desk
 
-[![Release](https://img.shields.io/badge/release-v1.0.0-435b67?style=flat-square)](https://github.com/Bunny1239799/faisal-hills-ai-lead-desk/releases/tag/v1.0.0)
+[![Release](https://img.shields.io/badge/release-latest-435b67?style=flat-square)](https://github.com/Bunny1239799/faisal-hills-ai-lead-desk/releases/latest)
 [![Tests](https://img.shields.io/badge/tests-1%2C189%20passing%20%C2%B7%200%20failed-2EA44F?style=flat-square)](#tests)
 [![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](requirements.txt)
 [![FastAPI](https://img.shields.io/badge/console-FastAPI-009688?style=flat-square)](app/server.py)
