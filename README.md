@@ -152,6 +152,8 @@ current count and date are recorded in
 - `docs/UPLOAD_GUIDE.md` — how to package and submit this project to
   evaluation platforms, including what is deliberately excluded.
 - `docs/DEMO_SCRIPT.md`, `docs/BACKUP_POLICY.md`, `docs/m12_api_contract.json`.
+- [CHANGELOG.md](CHANGELOG.md) — what changed in each release.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — setup and the guarantees a change must keep.
 
 ## Status
 
